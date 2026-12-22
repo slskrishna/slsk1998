@@ -1,46 +1,37 @@
-# 👋 Hi, I'm Sai Krishna
+# Hi, I'm Sai Krishna 👋
 
-I'm a **Deep Learning Engineer** with 6+ years of experience in designing and implementing innovative AI solutions, primarily in **computer vision**. I thrive on leveraging AI to solve real-world problems and driving impactful results across diverse industries.
+**Software Engineer III @ Google** · Ex-Staff Engineer (Enphase Solar) · B.Tech CSE, **IIT Delhi**  
+📍 Bengaluru, India · 🌐 [Portfolio](https://slsk1998.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/sai-krishna-065917118/) · ✉️ slskrishna1998@gmail.com
 
----
-
-## 🚀 Skills
-- Expertise in **neural networks** for vision tasks: edge detection, image segmentation, object detection, and image classification.
-- Proficient in **deep learning frameworks**: TensorFlow, PyTorch.
-- Skilled in **quantization, benchmarking, and deployment of models** on Qualcomm Snapdragon DSP.
-- Strong foundation in **model optimization** and continuous improvement through **augmentation** and **ablation studies**.
+6+ years designing, optimizing, and deploying deep learning models for complex **computer vision** challenges—alongside scalable **production ML pipelines** and **tool-use AI agents**.
 
 ---
 
-## 💡 Recent Experience
+## 🛠️ Technical Stack
 
-### Staff Engineer at **Enphase Energy** (07/2023 - Present)
-- Leading development of **deep learning models** for automated **solar design**.
-
-### Senior Engineer at **Enphase Energy** (10/2021 - 06/2023)
-- Built state-of-the-art solutions for solar technology.
-
-### Innovation Engineer at **OnePlus Software R&D** (07/2019 - 10/2021)
-- Researched and implemented **SOTA computer vision** deep learning models.
+- **Languages:** `Python` · `Java` · `TypeScript` · `SQL`
+- **Frameworks:** `PyTorch` · `TensorFlow` · `OpenCV` · `Keras` · `YDF`
+- **Specializations:** `Neural Networks` · `Computer Vision` · `Transformers` · `Quantization` · `AI Agents / Tool Calling`
+- **Tools & Cloud:** `AWS` · `Git` · `Docker` · `Kubernetes` · `Mezmo` · `Dynatrace` · `Spanner`
 
 ---
 
-## 📚 Education
-- **B.Tech in Computer Science** from *IIT Delhi* (2015 - 2019).
+## 💼 Experience Highlights
+
+- **Software Engineer III · Google** *(Aug 2025 – Present)*  
+  Built an end-to-end Python ML outlier detection framework using multivariate Isolation Forests and DIFFI diagnostics—scaling automated anomaly detection from **0 to 80+ compensation plans** with reproducible low-latency scoring.
+- **Staff Engineer · Enphase Solar** *(Oct 2021 – Aug 2025)*  
+  Led deep learning roof-line detection (**+7% accuracy**, **3k → 15k** automated data pipeline, **92%** rooftype / **85%** wall accuracy) and quantized RCNN obstruction detection to 8-bit (**4× faster** inference).
+- **Research Engineer · OnePlus R&D** *(July 2019 – Sept 2021)*  
+  Boosted background scene classification to **98.3%** with **5×** quantization-aware speedup, and built a GAN + 3D OBJ pipeline for eyeglass glare removal (**PSNR 33**).
 
 ---
 
-## 🎯 Current Goals
-- I am seeking opportunities that align with my expertise in deep learning and computer vision, focusing on roles that involves individual contribution. I'm particularly interested in contributing to the development of innovative products and solutions that reach and impact a broader audience globally, allowing me to drive meaningful, large-scale results with my skills and experience.
+## 📜 Patents & Honors
+
+- **4 Patents** spanning generative pre-execution financial validation, noiseless voice device selection, secure cellular IoT control, and automated social media file filtering.
+- **Awards:** Enphase Energizer Award *(2023)* · OnePlus Performer Award *(2020)* · **JEE Advanced AIR 512** *(2015)*
 
 ---
 
-## 🌱 Interests
-- Exploring novel AI techniques to solve **complex real-world problems**.
-- Mentoring aspiring engineers and contributing to the tech community.
-
----
-
-## 📫 Let's Connect!
-- [GitHub](https://github.com/slsk1998)
-- [LinkedIn](https://www.linkedin.com/in/sai-krishna-065917118/)
+👉 **Full experience, skills & resume:** [slsk1998.github.io](https://slsk1998.github.io)
