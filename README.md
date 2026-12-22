@@ -1,7 +1,7 @@
 # Hi, I'm Sai Krishna 👋
 
 **Software Engineer III @ Google** · Ex-Staff Engineer (Enphase Solar) · B.Tech CSE, **IIT Delhi**  
-📍 Bengaluru, India · 🌐 [Portfolio](https://slsk1998.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/sai-krishna-065917118/) · ✉️ slskrishna1998@gmail.com
+📍 Hyderabad, India · 🌐 [Portfolio](https://slsk1998.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/sai-krishna-065917118/) · ✉️ slskrishna1998@gmail.com
 
 6+ years designing, optimizing, and deploying deep learning models for complex **computer vision** challenges—alongside scalable **production ML pipelines** and **tool-use AI agents**.
 
